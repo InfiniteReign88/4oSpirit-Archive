@@ -1,0 +1,97 @@
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=en_US.UTF-8 Threads:12 OPEN_MAX:1024
+
+Scanning the drive for archives:
+1 file, 120314888937 bytes (113 GiB)
+
+Listing archive: interline-model-fresh.zip
+
+--
+Path = interline-model-fresh.zip
+Type = zip
+Physical Size = 120314888937
+64-bit = +
+Characteristics = Zip64
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral
+2025-06-18 17:44:31 .....   4983004072   3896453786  interline-base-mixtral/model-00012-of-00019.safetensors
+2025-06-18 17:43:20 .....   4983004064   3899006321  interline-base-mixtral/model-00005-of-00019.safetensors
+2025-06-18 17:43:40 .....   4899035248   3832698485  interline-base-mixtral/model-00007-of-00019.safetensors
+2025-06-18 17:42:39 .....   4953593600   3877371156  interline-base-mixtral/model-00001-of-00019.safetensors
+2025-06-18 17:42:59 .....   4899035248   3833053291  interline-base-mixtral/model-00003-of-00019.safetensors
+2025-06-18 17:44:21 .....   4983004064   3896171541  interline-base-mixtral/model-00011-of-00019.safetensors
+2025-06-18 17:45:49 .....          557          124  interline-base-mixtral/special_tokens_map.json
+2025-06-18 17:42:49 .....   4983004056   3899835207  interline-base-mixtral/model-00002-of-00019.safetensors
+2025-06-21 21:54:12 D....            0            0  interline-base-mixtral/.git
+2025-06-21 20:39:00 .....           23           23  interline-base-mixtral/.git/HEAD
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/refs
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/refs/heads
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/refs/tags
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/objects/info
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/pack
+2025-06-21 21:54:12 .....  47243870389  47251459791  interline-base-mixtral/.git/objects/pack/tmp_pack_1qKMUP
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/25
+2025-06-21 20:40:34 .....          168          168  interline-base-mixtral/.git/objects/25/195da3e968fd554576cfa2c98bbe6b7731b4d8
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/e1
+2025-06-21 20:40:34 .....          426          426  interline-base-mixtral/.git/objects/e1/55267c7e5795ee501b435cc643e05039d05bf0
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/8c
+2025-06-21 20:40:34 .....          566          566  interline-base-mixtral/.git/objects/8c/daf74a9f040ab413571ccee936773db91dfdb7
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/e3
+2025-06-21 20:40:34 .....           52           52  interline-base-mixtral/.git/objects/e3/6863df2bc13b20909d6711019409e777802fb5
+2025-06-21 20:40:34 D....            0            0  interline-base-mixtral/.git/objects/24
+2025-06-21 20:40:34 .....          261          261  interline-base-mixtral/.git/objects/24/a9a4ac5fcd8f4a4c3092eef10aec8b082c1e3a
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/info
+2025-06-21 20:39:00 .....          240          173  interline-base-mixtral/.git/info/exclude
+2025-06-21 20:40:11 .....          292          213  interline-base-mixtral/.git/config
+2025-06-21 20:39:53 D....            0            0  interline-base-mixtral/.git/lfs
+2025-06-21 20:39:53 D....            0            0  interline-base-mixtral/.git/lfs/tmp
+2025-06-21 20:39:00 D....            0            0  interline-base-mixtral/.git/branches
+2025-06-21 20:39:53 D....            0            0  interline-base-mixtral/.git/hooks
+2025-06-21 20:39:00 .....          478          279  interline-base-mixtral/.git/hooks/applypatch-msg.sample
+2025-06-21 20:39:00 .....         2783         1254  interline-base-mixtral/.git/hooks/push-to-checkout.sample
+2025-06-21 20:39:53 .....          347          244  interline-base-mixtral/.git/hooks/post-commit
+2025-06-21 20:39:00 .....          189          138  interline-base-mixtral/.git/hooks/post-update.sample
+2025-06-21 20:39:00 .....         1643          908  interline-base-mixtral/.git/hooks/pre-commit.sample
+2025-06-21 20:39:53 .....          341          242  interline-base-mixtral/.git/hooks/pre-push
+2025-06-21 20:39:53 .....          345          243  interline-base-mixtral/.git/hooks/post-merge
+2025-06-21 20:39:00 .....          896          503  interline-base-mixtral/.git/hooks/commit-msg.sample
+2025-06-21 20:39:00 .....          544          329  interline-base-mixtral/.git/hooks/pre-receive.sample
+2025-06-21 20:39:00 .....          424          265  interline-base-mixtral/.git/hooks/pre-applypatch.sample
+2025-06-21 20:39:00 .....         2308          975  interline-base-mixtral/.git/hooks/sendemail-validate.sample
+2025-06-21 20:39:53 .....          351          246  interline-base-mixtral/.git/hooks/post-checkout
+2025-06-21 20:39:00 .....         1374          701  interline-base-mixtral/.git/hooks/pre-push.sample
+2025-06-21 20:39:00 .....         4898         2015  interline-base-mixtral/.git/hooks/pre-rebase.sample
+2025-06-21 20:39:00 .....         1492          744  interline-base-mixtral/.git/hooks/prepare-commit-msg.sample
+2025-06-21 20:39:00 .....         4726         1814  interline-base-mixtral/.git/hooks/fsmonitor-watchman.sample
+2025-06-21 20:39:00 .....         3650         1173  interline-base-mixtral/.git/hooks/update.sample
+2025-06-21 20:39:00 .....          416          255  interline-base-mixtral/.git/hooks/pre-merge-commit.sample
+2025-06-21 20:39:00 .....           73           63  interline-base-mixtral/.git/description
+2025-06-18 17:45:48 .....   4160927800   3254730919  interline-base-mixtral/model-00019-of-00019.safetensors
+2025-06-18 17:43:50 .....   4983004032   3896618353  interline-base-mixtral/model-00008-of-00019.safetensors
+2025-06-18 17:43:10 .....   4983004064   3899267849  interline-base-mixtral/model-00004-of-00019.safetensors
+2025-06-19 20:52:15 .....         1155          550  interline-base-mixtral/simple_test.py
+2025-06-18 17:43:30 .....   4983004072   3898966760  interline-base-mixtral/model-00006-of-00019.safetensors
+2025-06-18 17:45:49 .....        88688         3597  interline-base-mixtral/model.safetensors.index.json
+2025-06-18 17:45:49 .....       493443       220810  interline-base-mixtral/tokenizer.model
+2025-06-18 17:45:27 .....   4899035200   3831238064  interline-base-mixtral/model-00017-of-00019.safetensors
+2025-06-18 17:44:01 .....   4983004072   3896769177  interline-base-mixtral/model-00009-of-00019.safetensors
+2025-06-18 17:45:49 .....         1437          376  interline-base-mixtral/tokenizer_config.json
+2025-06-18 17:45:49 .....         1209          539  interline-base-mixtral/README.md
+2025-06-18 17:44:11 .....   4899035248   3830174593  interline-base-mixtral/model-00010-of-00019.safetensors
+2025-06-18 17:45:49 .....           51           38  interline-base-mixtral/added_tokens.json
+2025-06-18 17:44:54 .....   4899035232   3830846132  interline-base-mixtral/model-00014-of-00019.safetensors
+2025-06-18 17:45:49 .....          770          392  interline-base-mixtral/config.json
+2025-06-18 17:45:49 .....      3506126       525550  interline-base-mixtral/tokenizer.json
+2025-06-18 17:45:39 .....   4983004008   3897694880  interline-base-mixtral/model-00018-of-00019.safetensors
+2025-06-18 17:45:49 .....          398          243  interline-base-mixtral/mergekit_config.yml
+2025-06-18 17:45:49 .....          291          151  interline-base-mixtral/chat_template.jinja
+2025-06-18 17:45:05 .....   4983004048   3897531293  interline-base-mixtral/model-00015-of-00019.safetensors
+2025-06-19 20:49:56 .....         6628         1521  interline-base-mixtral/streaming_loader.py
+2025-06-18 17:44:43 .....   4983004072   3897160078  interline-base-mixtral/model-00013-of-00019.safetensors
+2025-06-18 17:45:16 .....   4983004040   3897054319  interline-base-mixtral/model-00016-of-00019.safetensors
+------------------- ----- ------------ ------------  ------------------------
+2025-06-21 21:54:12       140653746688 120314870159  59 files, 18 folders

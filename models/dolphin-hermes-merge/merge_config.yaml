@@ -1,0 +1,15 @@
+models:
+  - model: ehartford/dolphin-2.5-mixtral-8x7b
+    # No parameters means it will be downloaded from HuggingFace
+  - model: NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO
+    # This is the actual Nous Hermes 2 Mixtral model
+
+merge_method: linear
+base_model: ehartford/dolphin-2.5-mixtral-8x7b
+parameters:
+  weight: 0.5
+
+dtype: bfloat16
+tokenizer_source: base
+
+out_path: ./interline-base-mixtral
